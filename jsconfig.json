@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@/components/*": ["src/components/*"],
+      "@/entities/*": ["src/entities/*"],
+      "@/integrations/*": ["src/integrations/*"],
+      "@/utils": ["src/utils/index.js"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
+
+

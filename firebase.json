@@ -1,0 +1,20 @@
+{
+  "emulators": {
+    "ui": {
+      "host": "localhost",
+      "port": 5000
+    },
+    "auth": {
+      "host": "localhost",
+      "port": 9090
+    },
+    "firestore": {
+      "host": "localhost",
+      "port": 8085
+    },
+    "storage": {
+      "host": "localhost",
+      "port": 9195
+    }
+  }
+}
